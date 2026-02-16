@@ -1,16 +1,19 @@
-## Hi there 👋
+# MIKA
 
-<!--
-**mika24mika/mika24mika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+こんにちは。〇〇を制作しています。
+コンセプトやプロセスを大切にしています。
 
-Here are some ideas to get you started:
+## Works
+### 作品タイトル1
+説明を書く
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 作品タイトル2
+説明を書く
+
+## Skills
+- 使用ツール：
+- 使用技法：
+
+## Contact
+メールやSNSリンク
